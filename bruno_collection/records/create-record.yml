@@ -1,0 +1,22 @@
+info:
+  name: Create Expense Record (Bearer Auth)
+  type: http
+  seq: 1
+http:
+  method: POST
+  url: "{{baseUrl}}record"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: "Bearer {{accessToken}}"
+  body:
+    type: json
+    data: |-
+      {
+        "category_id": 1,
+        "amount": 50.00
+      }
+settings:
+  encodeUrl: true
+  timeout: 0

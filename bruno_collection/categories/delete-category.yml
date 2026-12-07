@@ -1,0 +1,13 @@
+info:
+  name: Delete Category
+  type: http
+  seq: 4
+http:
+  method: DELETE
+  url: "{{baseUrl}}category/1"
+  headers:
+    - name: Authorization
+      value: "Bearer {{accessToken}}"
+settings:
+  encodeUrl: true
+  timeout: 0

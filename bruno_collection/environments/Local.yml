@@ -1,0 +1,14 @@
+name: Local
+variables:
+  - name: protocol
+    value: http
+  - name: hostname
+    value: localhost
+  - name: port
+    value: "8080"
+  - name: basePath
+    value: /
+  - name: baseUrl
+    value: "{{protocol}}://{{hostname}}:{{port}}{{basePath}}"
+  - name: accessToken
+    value: ""

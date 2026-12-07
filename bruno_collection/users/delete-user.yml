@@ -1,0 +1,13 @@
+info:
+  name: Delete User (Admin)
+  type: http
+  seq: 4
+http:
+  method: DELETE
+  url: "{{baseUrl}}user/3"
+  headers:
+    - name: Authorization
+      value: "Bearer {{accessToken}}"
+settings:
+  encodeUrl: true
+  timeout: 0

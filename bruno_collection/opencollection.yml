@@ -1,0 +1,5 @@
+opencollection: 1.0.0
+info:
+  name: SCLab4 JWT & RBAC Expense Tracker API
+  summary: Argon2 + JWT Auth + RBAC + Accounts API collection
+  version: 1.0.0
